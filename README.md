@@ -12,7 +12,10 @@
 
 ## 编译参数
 
+> gkt3
 `valac --pkg gtk+-3.0 nmn.valac`
+> gtk4
+`meson setup build && ninja -C build`
 
 > 以前的源码，有一些内部`deprecated`，导致有几个警告。
 > 字体不对的，可以alias字体名，或者改源码里面的`string fontname="WenQuanYi Zen Hei Mono";`。
